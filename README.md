@@ -1,4 +1,4 @@
-# Jornada Gamificada de Git e GitHub
+# Jornada Gamificada de Git e GitHub!
 
 | ![](.gitbook/assets/git-github.png) | Nesta jornada, vamos explorar o **universo do Git e do GitHub**, aprendendo desde os conceitos fundamentais de **versionamento de código** até técnicas mais avançadas de **colaboração e manipulação de histórico**. A cada nível, vamos desbloquear novos conhecimentos, sempre com tarefas práticas, objetivos claros e com o apoio de itens do [inventário](inventario/pergaminho-do-controle-temporal-de-codigos.md), para que você ganhe confiança ao versionar seus projetos! |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
